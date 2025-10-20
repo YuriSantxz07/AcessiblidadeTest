@@ -1,0 +1,14 @@
+/* src/components/MainContent.css */
+.main-content {
+  flex: 1; /* Faz o conteúdo principal crescer para ocupar o espaço */
+  padding: 2rem;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap; /* Permite que os cards quebrem a linha */
+  justify-content: center; /* Centraliza os cards */
+  gap: 1.5rem; /* Espaço entre os cards */
+  max-width: 1200px;
+  margin: 0 auto;
+}

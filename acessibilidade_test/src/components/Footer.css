@@ -1,0 +1,10 @@
+/* src/components/Footer.css */
+.app-footer {
+  background-color: #1a1a1a;
+  color: #888;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: auto; /* Garante que ele seja empurrado para o final */
+  border-top: 1px solid #333;
+  font-size: 0.9rem;
+}
